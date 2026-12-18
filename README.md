@@ -1,6 +1,8 @@
 # Docker Images
 
-Custom Docker images of legacy/discontinued software — built and published to GHCR.
+Docker images of software that has no suitable official image: legacy or
+discontinued releases, and tools whose upstream does not publish an image yet.
+Built and published to GHCR and Docker Hub.
 
 ## Image index
 
